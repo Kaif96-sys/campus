@@ -1,0 +1,14 @@
+# Python virtual environments and bytecode
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets and environment files
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Local tooling
+.pytest_cache/
+.mypy_cache/
